@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Blog with Tailwind</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-indigo-600">MyBlog</a>
+            <div class="space-x-4">
+                <a href="#" class="text-gray-700 hover:text-indigo-600">Home</a>
+                <a href="#" class="text-gray-700 hover:text-indigo-600">About</a>
+                <a href="#" class="text-gray-700 hover:text-indigo-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    
+    <div class="container mx-auto px-4 py-8 grid gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-16">
+        <!-- Card 1 -->
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+            <img src="Images/img1.png" alt="Blog Image" class="w-full h-48 object-cover">
+            <div class="p-4">
+                <h2 class="text-xl font-semibold mb-2">Blog Post Title 1</h2>
+                <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor.</p>
+                <a href="#" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-500">Read More</a>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+            <img src="Images/img2.png" alt="Blog Image" class="w-full h-48 object-cover">
+            <div class="p-4">
+                <h2 class="text-xl font-semibold mb-2">Blog Post Title 2</h2>
+                <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor.</p>
+                <a href="#" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-500">Read More</a>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+            <img src="Images/img3.png" alt="Blog Image" class="w-full h-48 object-cover">
+            <div class="p-4">
+                <h2 class="text-xl font-semibold mb-2">Blog Post Title 3</h2>
+                <p class="text-gray-600 mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor.</p>
+                <a href="#" class="bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-500">Read More</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white shadow-inner mt-12">
+        <div class="container mx-auto px-4 py-6 text-center">
+            <p class="text-gray-700 mb-4">Follow us on social media:</p>
+            <div class="flex justify-center space-x-4">
+                <a href="#" class="text-gray-700 hover:text-indigo-600">Facebook</a>
+                <a href="#" class="text-gray-700 hover:text-indigo-600">Twitter</a>
+                <a href="#" class="text-gray-700 hover:text-indigo-600">Instagram</a>
+            </div>
+            <p class="text-gray-500 mt-4">&copy; 2025 MyBlog. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
